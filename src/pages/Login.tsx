@@ -35,7 +35,7 @@ const Login: React.FC = () => {
       </IonItem>
 <IonItem>
     
-      <IonButton className='botao-cadastro' routerLink='/Register' size='full' fill='clear'>Cadastre-se</IonButton>
+      <IonButton className='botao-cadastro' routerLink='/Register' expand='block' fill='clear'>Cadastre-se</IonButton>
       <IonButton
     expand="block"
     onClick={() => navigate('/home')}

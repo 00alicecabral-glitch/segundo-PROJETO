@@ -47,14 +47,14 @@ setPasswordError('');
     };
   return ( 
     <IonPage className='fundo-register'>
-        <Ion-Header>
+        <IonHeader>
         <IonToolbar>
           <IonButtons slot="start">
             <IonMenuButton menu="first" autoHide={false} />
           </IonButtons>
           <IonTitle>Register</IonTitle>
         </IonToolbar>
-      </Ion-Header>
+      </IonHeader>
      <IonContent>
     <div className='tela-register'>
               <IonTitle>{isEditing ? 'Editar cadastro' : ''}</IonTitle>

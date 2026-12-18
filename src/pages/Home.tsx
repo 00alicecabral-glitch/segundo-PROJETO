@@ -71,7 +71,7 @@ return (
       </IonText>
 
   <div className="container-cards">
-    {cards.map((card) => (
+    {cards.map((card, index) => (
       <IonCard className="card-menor" key={card.id}>
       {card.imagem && (
         <img src={card.imagem} alt="Imagem adicionada" />

@@ -68,8 +68,8 @@ const Menu: React.FC = () => {
           })}
         </IonList>
         <div className="botão-login">
-  <IonButton size='full' fill='clear' routerLink="/Login">Login</IonButton>
-  <IonButton size='full' fill='clear' routerLink="/Register">Cadastros</IonButton>
+  <IonButton expand='block' fill='clear' routerLink="/Login">Login</IonButton>
+  <IonButton expand='block' fill='clear' routerLink="/Register">Cadastros</IonButton>
 </div>
                 
       </IonContent>
