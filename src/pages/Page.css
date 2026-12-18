@@ -1,0 +1,53 @@
+.botao-login {
+  --background: #757D6F;
+  --color: #ffffff;
+}
+.botao-cadastro {
+  --background: #757D6F;
+  --color: #ffffff;
+}
+.Início {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.Início h1 {
+  color: #6D0808;
+  font-size: 38px;
+}
+
+.Início p {
+  font-size: 22px;
+}
+
+.Início-botoes {
+  width: 100%;
+  max-width: 300px;
+  margin-top: 25px;
+}
+
+.Início-botoes ion-button {
+  --background: #6D0808;
+  --color: white;
+  --border-radius: 12px;
+  margin-top: 15px;
+  height: 48px;
+}
+
+ion-page {
+  background: #EEEAD7 !important;
+}
+
+ion-header ion-toolbar {
+  --background: #EEEAD7 !important;
+  --color: #6D0808;
+}
+
+ion-content {
+  --background: #EEEAD7 !important;
+}

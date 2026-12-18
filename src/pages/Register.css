@@ -1,0 +1,24 @@
+.tela-register {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #EEEAD7;
+
+}
+
+.tela-register form {
+  width: min(100% - 32px, 560px);
+  margin: 24px auto;
+}
+.botao-comfirma {
+  --background: #6D0808;
+  --color: #ffffff;
+  --border-radius: 10px;
+}
+.titulo {
+  color: #6D0808;
+  font-size: 24px;
+  font-weight: 600;
+}
+.fundo-register {
+  --background: #EEEAD7 !important;
+}

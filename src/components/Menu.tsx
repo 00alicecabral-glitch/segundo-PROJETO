@@ -45,11 +45,11 @@ const Menu: React.FC = () => {
   const location = useLocation();
 
   return (
-    <IonMenu contentId="main" type="overlay">
+    <IonMenu menuId="first" contentId="main" type="overlay"disabled={false}> 
       <IonContent>
         <IonList id="inbox-list">
-          <IonListHeader>Inbox</IonListHeader>
-          <IonNote>hi@ionicframework.com</IonNote>
+          <IonListHeader>Wonderly </IonListHeader>
+          <IonNote></IonNote>
           {appPages.map((appPage, index) => {
             return (
               <IonMenuToggle key={index} autoHide={false}>
@@ -68,8 +68,9 @@ const Menu: React.FC = () => {
           })}
         </IonList>
         <div className="botão-login">
-                  <IonButton size='full' fill='clear' routerLink="/Login">Login</IonButton>
-                </div>
+  <IonButton size='full' fill='clear' routerLink="/Login">Login</IonButton>
+  <IonButton size='full' fill='clear' routerLink="/Register">Cadastros</IonButton>
+</div>
                 
       </IonContent>
     </IonMenu>

@@ -4,3 +4,48 @@
     align-items: center;
     height: 100%;
 }
+ion-content {
+  --background: #fce4ec;
+}
+
+ion-card {
+  --background: #ffffff;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+ion-card-title {
+  color: #757D6F;
+  font-weight: bold;
+}
+
+ion-item {
+  --background: #fff0f5;
+  --color: #757D6F;
+  --border-color: #f3c4d7;
+}
+
+ion-input {
+  --color: #757D6F ;
+  --highlight-color-focused: #757D6F ;
+}
+
+ion-label {
+  color: #6D0808 ;
+}
+
+ion-button {
+  --background: #6D0808;
+  --color: #ffffff;
+  --border-radius: 10px;
+}
+
+.botao-login {
+  --background: #757D6F;
+  --color: #ffffff;
+}
+.botao-cadastro {
+  --background: #757D6F;
+  --color: #ffffff;
+}

@@ -5,16 +5,16 @@ import ExploreContainer from '../components/ExploreContainer';
 import './Page.css';
 
 const Page: React.FC = () => {
-  const { name = '' } = useParams<{ name: string }>();
+  const { name = 'Início' } = useParams<{ name: string }>();
 
   return (
     <IonPage>
       <IonHeader>
         <IonToolbar>
           <IonButtons slot="start">
-            <IonMenuButton />
+            <IonMenuButton menu= "first" autoHide={false} />
           </IonButtons>
-          <IonTitle>{name}</IonTitle>
+          <IonTitle>{}</IonTitle>
         </IonToolbar>
       </IonHeader>
 
@@ -24,9 +24,14 @@ const Page: React.FC = () => {
             <IonTitle size="large">{name}</IonTitle>
           </IonToolbar>
         </IonHeader>
-        <div className="botão-login">
-          <IonButton routerLink="/Login">Login</IonButton>
-        </div>
+        <div className="Início">
+  <h1>Seja bem-vindo!</h1>
+  <span>Escolha uma opção para continuar.</span>
+  <div className="Início-botoes">
+    <IonButton routerLink="/login" expand="block">Login</IonButton>
+    <IonButton routerLink="/Register" expand="block">Cadastros</IonButton>
+  </div>
+</div>
         
 
         
